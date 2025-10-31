@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HamStan – Die Kunst, Ruhe zu gestalten</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="description" content="HamStan – Handgefertigte Hängemattengestelle und Designmöbel aus Esche. Die Kunst, Ruhe zu gestalten." />
+  </head>
+  <body class="bg-white text-gray-800 font-sans">
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('dein-bild.jpg')">
+      <div class="bg-white/60 backdrop-blur-sm p-10 rounded-2xl text-center max-w-2xl">
+        <h1 class="text-5xl font-serif mb-4 tracking-tight">HamStan</h1>
+        <p class="text-xl text-gray-700 italic mb-6">Die Kunst, Ruhe zu gestalten.</p>
+        <a href="#design" class="text-lg underline hover:no-underline">Kollektion ansehen</a>
+      </div>
+    </section>
+
+    <!-- Statement -->
+    <section class="py-24 px-6 md:px-20 text-center">
+      <h2 class="text-3xl font-serif mb-8">Ruhe kann man bauen.</h2>
+      <p class="max-w-3xl mx-auto text-lg leading-relaxed">
+        In einer Welt, die immer lauter wird, baut <strong>HamStan</strong> Orte der Stille.
+        Handgefertigt aus Esche – reduziert auf das Wesentliche: Form, Funktion, Gefühl.
+      </p>
+    </section>
+
+    <!-- Design Section -->
+    <section id="design" class="bg-gray-50 py-24 px-6 md:px-20 text-center">
+      <img src="haengematte.jpg" alt="HamStan Hängemattengestell" class="mx-auto mb-10 rounded-2xl shadow-md max-w-3xl" />
+      <h3 class="text-2xl font-serif mb-4">HamStan – Ruhe im Gleichgewicht</h3>
+      <p class="max-w-2xl mx-auto text-lg leading-relaxed">
+        Gefertigt aus Esche, präzise geformt durch Formverleimung.  
+        Jede Kurve folgt der Bewegung der Hängematte – jede Faser trägt Gelassenheit.
+      </p>
+      <p class="mt-6 text-gray-600 italic">Preis: ab 3.500 € &nbsp;•&nbsp; Fertigung auf Anfrage</p>
+    </section>
+
+    <!-- Detail Gallery -->
+    <section class="py-24 px-6 md:px-20">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <img src="detail1.jpg" class="rounded-xl shadow-sm" alt="Holzdetail 1" />
+        <img src="detail2.jpg" class="rounded-xl shadow-sm" alt="Holzdetail 2" />
+        <img src="detail3.jpg" class="rounded-xl shadow-sm" alt="Holzdetail 3" />
+      </div>
+      <p class="text-center mt-8 italic text-gray-600">In jedem Detail liegt Stille.</p>
+    </section>
+
+    <!-- Dog Section -->
+    <section class="bg-gray-100 py-24 px-6 md:px-20">
+      <div class="md:flex items-center justify-between max-w-6xl mx-auto gap-10">
+        <div class="md:w-1/2 mb-10 md:mb-0">
+          <img src="dog.jpg" alt="Dog Beistellmöbel" class="rounded-2xl shadow-md" />
+        </div>
+        <div class="md:w-1/2">
+          <h3 class="text-3xl font-serif mb-4">Dog – Der kleine Ruhepol</h3>
+          <p class="text-lg leading-relaxed">
+            Ein Beistellmöbel mit derselben Sprache: ruhig, organisch, unaufdringlich.  
+            <em>Dog</em> ergänzt <em>HamStan</em> wie ein leiser Gedanke – kaum sichtbar, aber wesentlich.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Über mich -->
+    <section class="py-24 px-6 md:px-20 text-center">
+      <img src="portrait.jpg" alt="Designer Portrait" class="w-40 h-40 rounded-full mx-auto mb-8 object-cover shadow-md" />
+      <h3 class="text-2xl font-serif mb-4">Über den Gestalter</h3>
+      <p class="max-w-3xl mx-auto text-lg leading-relaxed">
+        Ich bin Holzdesigner und CNC-Fachkraft.  
+        Meine Arbeit ist eine Suche nach Ruhe, Präzision und Wahrheit im Material.  
+        <br /><br />
+        <strong>HamStan</strong> ist kein Möbelstück, sondern eine Haltung.
+      </p>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="bg-gray-50 py-24 text-center">
+      <h3 class="text-2xl font-serif mb-6">Kontakt</h3>
+      <p class="text-lg mb-4">Jedes Stück ist ein Unikat.</p>
+      <p class="text-lg text-gray-700">
+        📧 <a href="mailto:deine@email.de" class="underline hover:no-underline">deine@email.de</a><br />
+        📍 [Deine Stadt oder Werkstatt]
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 text-center text-gray-500 text-sm">
+      © <script>document.write(new Date().getFullYear())</script> HamStan – Design & Handwerk von [Dein Name]  
+      <br />
+      <span class="italic">„Ruhe kann man bauen.“</span>
+    </footer>
+
+  </body>
+</html>
